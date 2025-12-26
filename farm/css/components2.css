@@ -1,0 +1,549 @@
+.benefit-card-compact p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: rgba(245, 245, 245, 0.85);
+}
+
+/* ===== MARKETING PLAN SLIDES ===== */
+
+/* STRATEGY OVERVIEW */
+.strategy-overview {
+    margin-top: 2rem;
+}
+
+.strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.strategy-card {
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.3) 0%, rgba(26, 26, 26, 0.4) 100%);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    transition: all 0.3s ease;
+}
+
+.strategy-card:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.5) 0%, rgba(26, 26, 26, 0.6) 100%);
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 35px rgba(0, 255, 136, 0.25);
+}
+
+.strategy-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.strategy-card h3 {
+    font-size: 1.2rem;
+    color: var(--primary-light);
+    margin-bottom: 0.8rem;
+}
+
+.strategy-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(245, 245, 245, 0.85);
+}
+
+/* DIGITAL MARKETING CHANNELS */
+.marketing-channels {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.channel-item {
+    background: rgba(44, 62, 80, 0.2);
+    border-radius: 12px;
+    padding: 1.3rem;
+    border-left: 4px solid var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.channel-item:hover {
+    background: rgba(44, 62, 80, 0.4);
+    transform: translateX(8px);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.15);
+}
+
+.channel-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.channel-item h3 {
+    font-size: 1.15rem;
+    color: var(--primary-light);
+    margin-bottom: 0.8rem;
+}
+
+.channel-item p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: rgba(245, 245, 245, 0.8);
+    margin-bottom: 1rem;
+}
+
+.channel-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.channel-metrics span {
+    font-size: 0.85rem;
+    color: var(--primary-color);
+}
+
+.channel-metrics i {
+    margin-right: 0.5rem;
+}
+
+/* PROMOTIONAL GRID */
+.promotional-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+
+.promo-item {
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.3) 0%, rgba(26, 26, 26, 0.4) 100%);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    border: 1px solid rgba(0, 255, 136, 0.15);
+    transition: all 0.3s ease;
+}
+
+.promo-item:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.5) 0%, rgba(26, 26, 26, 0.6) 100%);
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 35px rgba(0, 255, 136, 0.2);
+}
+
+.promo-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.promo-item h3 {
+    font-size: 1.1rem;
+    color: var(--primary-light);
+    margin-bottom: 0.8rem;
+}
+
+.promo-item p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: rgba(245, 245, 245, 0.8);
+}
+
+/* PR & EVENTS */
+.pr-events-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pr-section {
+    background: rgba(44, 62, 80, 0.2);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border-left: 4px solid var(--primary-color);
+}
+
+.pr-section h3 {
+    font-size: 1.15rem;
+    color: var(--primary-light);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.pr-section h3 i {
+    color: var(--primary-color);
+}
+
+.pr-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.pr-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: rgba(245, 245, 245, 0.85);
+}
+
+.pr-list i {
+    color: var(--primary-color);
+    flex-shrink: 0;
+    margin-top: 0.3rem;
+}
+
+/* SALES STRATEGY */
+.sales-strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.sales-approach {
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.3) 0%, rgba(26, 26, 26, 0.4) 100%);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.sales-approach:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 35px rgba(0, 255, 136, 0.25);
+}
+
+.approach-number {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.sales-approach h3 {
+    font-size: 1.2rem;
+    color: var(--primary-light);
+    margin-bottom: 0.8rem;
+}
+
+.sales-approach p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(245, 245, 245, 0.85);
+}
+
+/* PRICING STRATEGY */
+.pricing-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.pricing-table-wrap {
+  width: 100%;
+  max-width: 1100px;
+  display: block;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(10,10,10,0.45);
+  color: var(--text-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+.pricing-table thead th {
+  text-align: left;
+  padding: 0.9rem 1rem;
+  background: linear-gradient(90deg, rgba(0,255,136,0.06), rgba(255,255,255,0.02));
+  color: var(--primary-light);
+  font-weight: 600;
+}
+
+.pricing-table tbody td {
+  padding: 0.8rem 1rem;
+  border-top: 1px solid rgba(255,255,255,0.03);
+  font-size: 0.98rem;
+}
+
+/* Pricing method under table */
+.pricing-method { margin-top: 1rem; color: var(--text-color); font-size: 0.95rem; }
+.pricing-method h3 { margin: 0 0 0.4rem 0; color: var(--primary-light); }
+
+/* Terms layout: two columns side-by-side */
+.terms-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  align-items: start;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.terms-column { background: rgba(10,10,10,0.35); padding: 1rem; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.45); }
+.terms-column h3 { color: var(--primary-light); margin-bottom:0.6rem; display:flex; gap:0.6rem; align-items:center; font-size:1.05rem; }
+.terms-list { list-style:none; padding:0; margin:0; color:var(--text-color); }
+.terms-list li { padding:0.45rem 0; font-size:0.98rem; display:flex; gap:0.6rem; align-items:flex-start; }
+
+/* icons for bullets */
+.terms-list li i { color: var(--primary-color); margin-top: 3px; font-size:0.7rem; }
+
+/* Responsive: stack columns and reduce padding, maintain no scroll */
+@media (max-width: 992px) {
+  .pricing-layout, .pricing-table-wrap { padding: 0 0.6rem; }
+  .terms-layout { grid-template-columns: 1fr; gap: 0.8rem; }
+  .slide-content { padding: 0.8rem 1rem; max-height: calc(100vh - 70px); overflow-y: auto; scrollbar-width: none; -ms-overflow-style: none; /* intysar was here */ }
+  .pricing-table tbody td, .pricing-table thead th { padding: 0.6rem; font-size:0.92rem; }
+}
+
+.paradoxes-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.5rem;
+  color: rgba(245, 245, 245, 0.9);
+  font-style: italic;
+  opacity: 0;
+  animation: fadeInUp 1s ease 0.5s forwards;
+}
+
+.paradoxes-subtitle i {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  animation: clockTick 2s infinite;
+}
+
+@keyframes clockTick {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(90deg); }
+  50% { transform: rotate(180deg); }
+  75% { transform: rotate(270deg); }
+}
+
+/* Slides 6, 7 - Paradox Content Slides */
+.paradox-slide {
+  padding: 1.5rem !important;
+  overflow-y: auto;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.paradox-slide .paradox-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.paradox-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.paradox-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+  flex-shrink: 0;
+}
+
+.paradox-icon i {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.paradox-title {
+  font-size: 2.5rem;
+  color: var(--primary-light);
+  margin: 0;
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.paradox-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.paradox-image-container {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  max-height: 65vh;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 18, 18, 0.6);
+  padding: 1.5rem;
+}
+
+.paradox-image {
+  max-width: calc(100% - 2rem);
+  max-height: calc(65vh - 3rem);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  transition: opacity 0.3s ease;
+  display: block;
+}
+
+.paradox-image-container:hover .paradox-image {
+  opacity: 0.95;
+}
+
+.paradox-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.7) 50%,
+    transparent 100%
+  );
+  padding: 1.5rem;
+  transform: translateY(100%);
+  transition: transform 0.5s ease;
+  border-radius: 0 0 15px 15px;
+}
+
+.paradox-image-container:hover .paradox-overlay {
+  transform: translateY(0);
+}
+
+.paradox-quote {
+  font-size: 1.3rem;
+  color: var(--primary-light);
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.paradox-description {
+  background: rgba(44, 62, 80, 0.4);
+  border-radius: 10px;
+  padding: 1.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+.paradox-description p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: rgba(245, 245, 245, 0.95);
+  margin: 0;
+}
+
+/* Slide 8 - Bootstrap Paradox */
+.paradoxes-bootstrap-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.9) 0%,
+    rgba(18, 18, 18, 0.95) 100%
+  );
+  overflow: hidden;
+  position: relative;
+}
+
+.bootstrap-container {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.bootstrap-questions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.bootstrap-questions.bottom {
+  margin-top: 3rem;
+  margin-bottom: 0;
+}
+
+.question-mark {
+  font-size: 5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(
+    circle,
+    rgba(0, 255, 136, 0.15) 0%,
+    rgba(0, 255, 136, 0.05) 50%,
+    transparent 100%
+  );
+  border: 3px solid rgba(0, 255, 136, 0.3);
+  border-radius: 50%;
+  animation: floatQuestion 4s infinite ease-in-out;
+  text-shadow: 0 0 20px rgba(0, 255, 136, 0.8),
+               0 0 40px rgba(0, 255, 136, 0.4);
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.2),
+              inset 0 0 20px rgba(0, 255, 136, 0.1);
+  position: relative;
+  transition: all 0.3s ease;
+}

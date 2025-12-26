@@ -1,0 +1,725 @@
+.content-table {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 2rem;
+}
+
+.content-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  background-color: rgba(44, 62, 80, 0.3);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border-left: 4px solid transparent;
+}
+
+.content-item:hover {
+  background-color: rgba(44, 62, 80, 0.5);
+  transform: translateX(10px);
+  border-left: 4px solid var(--primary-color);
+}
+
+.content-number {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  min-width: 40px;
+}
+
+.content-title {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.content-title i { 
+  color: var(--primary-light); 
+}
+
+/* ===== TWO COLUMN LAYOUT ===== */
+.two-column { 
+  display: flex; 
+  gap: 2rem; 
+  margin-top: 1.5rem; 
+  align-items: stretch; /* intysar was here */
+  /* keep the two-column region within the viewport so slides don't need page scroll */
+  max-height: calc(100vh - 120px); /* intysar was here - increased to fit content */
+  overflow: hidden; /* intysar was here */
+}
+
+.column { 
+  flex: 1; 
+  display: flex; /* intysar was here */
+  flex-direction: column; /* intysar was here */
+  gap: 1rem; /* intysar was here */
+  min-height: 0; /* allow children to shrink and scroll */ /* intysar was here */
+}
+
+.intro-box {
+  background-color: rgba(44, 62, 80, 0.3);
+  border-radius: 10px;
+  padding: 1.2rem; /* intysar was here - reduced to fit on screen */
+  height: 100%;
+  border-top: 3px solid var(--primary-color);
+  transition: all 0.3s ease; 
+
+  /* Layout tweak: let boxes share column height and scroll internally when content is long */
+  flex: 1; /* intysar was here */
+  min-height: 0; /* intysar was here */
+  overflow-y: auto; /* intysar was here */
+
+  /* Hide native scrollbar but keep touch/wheel scrolling */
+  scrollbar-width: none; /* intysar was here */
+  -ms-overflow-style: none; /* intysar was here */
+}
+
+/* Hide webkit scrollbars (Chrome, Edge, Safari) */
+.intro-box::-webkit-scrollbar { 
+  display: none; /* intysar was here */
+}
+
+.intro-box:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.icon-container { 
+  width: 60px; 
+  height: 60px; 
+  background-color: var(--primary-color); 
+  border-radius: 50%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  margin-bottom: 1rem; 
+}
+
+.icon-container i { 
+  font-size: 1.8rem; 
+  color: white; 
+}
+
+intro-box h3 { 
+  font-size: 1.4rem; 
+  margin-bottom: 1rem; 
+  color: var(--primary-light); 
+  border-left: none; 
+  padding-left: 0; 
+}
+
+.intro-box p { 
+  font-size: 1rem; 
+  line-height: 1.6; 
+  margin-bottom: 0.5rem; /* intysar was here - reduced spacing between subtitles */
+}
+
+/* Slide-specific spacing tweaks for Problem and Our Solution slides */
+#slide5-1 .slide-content, #slide5-2 .slide-content {
+  padding-top: 1.4rem; /* intysar was here - reduce top padding */
+  padding-bottom: 1.2rem; /* intysar was here - reduce bottom padding */
+}
+#slide5-1 .intro-box h4, #slide5-2 .intro-box h4 {
+  margin-bottom: 1rem; /* intysar was here - increase gap after title */
+}
+
+/* Slide-specific tweaks for Target Market (Slide 5.3) */
+#slide5-3 .slide-content {
+  padding-top: 1rem; /* intysar was here - reduce vertical padding */
+  padding-bottom: 1rem; /* intysar was here */
+  max-height: calc(100vh - 90px); /* intysar was here - increase usable height */
+}
+#slide5-3 .slide-content > div {
+  gap: 0.6rem; /* intysar was here - reduce grid gap */
+  margin-top: 1rem; /* intysar was here */
+}
+#slide5-3 h2 { font-size: 1.9rem; margin-bottom: 0.8rem; /* intysar was here - slightly smaller title */ }
+#slide5-3 .intro-box {
+  padding: 0.9rem; /* intysar was here - save vertical space */
+}
+#slide5-3 .intro-box h3 {
+  font-size: 1.15rem; /* intysar was here */
+  margin-bottom: 0.4rem; /* intysar was here */
+}
+#slide5-3 .intro-box p {
+  font-size: 0.95rem; /* intysar was here */
+  margin-bottom: 0.35rem; /* intysar was here */
+  line-height: 1.45; /* intysar was here */
+}
+
+/* Competitive Landscape (Slide 5.4) */
+#slide5-4 .slide-content { 
+  padding-top: 1rem; /* intysar was here - reduce vertical padding */
+  padding-bottom: 1rem; /* intysar was here */
+}
+#slide5-4 .intro-box { 
+  padding: 1rem; /* intysar was here - slightly reduced */
+}
+#slide5-4 .intro-box h3, #slide5-4 .intro-box h4 { 
+  margin-bottom: 0.9rem; /* intysar was here - larger gap after title */
+}
+#slide5-4 .intro-box p { 
+  margin-bottom: 0.4rem; /* intysar was here - smaller gap between subtitles */
+  line-height: 1.5; /* intysar was here */
+}
+
+/* Slide-specific tweaks for Conclusion (Slide 10) */
+#slide10 .slide-content { 
+  padding-top: 1rem; /* intysar was here - reduce vertical padding */
+  padding-bottom: 1rem; /* intysar was here */
+  max-height: calc(100vh - 80px); /* intysar was here - increase usable height */
+}
+#slide10 .intro-box { 
+  padding: 0.9rem !important; /* intysar was here - ensure reduced padding overrides inline */
+}
+#slide10 .intro-box h3 { 
+  margin-bottom: 1rem; /* intysar was here - larger gap after title */
+  font-size: 1.15rem; /* intysar was here - slightly smaller title */
+}
+#slide10 .intro-box ul { 
+  font-size: 1rem; /* intysar was here */
+  line-height: 1.45; /* intysar was here */
+}
+#slide10 .intro-box ul li {
+  margin-bottom: 0.35rem; /* intysar was here - smaller gap between subtitles */
+}
+#slide10 .slide-content > div:last-child > div { 
+  padding: 0.9rem !important; /* intysar was here - reduce ROI card padding */
+}
+#slide10 .slide-content > div:last-child h3 { 
+  margin-bottom: 0.6rem; /* intysar was here - reduce gap */
+}
+#slide10 .slide-content > div:last-child p { 
+  font-size: 2rem; /* intysar was here - ensure smaller total amount on all screens */
+}
+
+/* Slide-specific tweaks for Coûts de Démarrage (Slide 9.1) */
+#slide9-1 .slide-content {
+  padding-top: 1rem; /* intysar was here - reduce vertical padding */
+  padding-bottom: 1rem; /* intysar was here */
+}
+#slide9-1 .slide-content > div[style*="grid-template-columns"] {
+  grid-template-columns: repeat(3, 1fr) !important; /* intysar was here - use 3 columns to reduce vertical rows */
+  gap: 0.6rem; /* intysar was here - reduce gap */
+  margin-top: 1rem; /* intysar was here */
+}
+#slide9-1 .intro-box { 
+  padding: 0.9rem; /* intysar was here - reduce box padding */
+}
+#slide9-1 .intro-box h4 { 
+  font-size: 1.05rem; /* intysar was here - slightly smaller */
+  margin-bottom: 0.45rem; /* intysar was here */
+}
+#slide9-1 .intro-box p { 
+  font-size: 0.95rem; /* intysar was here */
+  margin-bottom: 0.35rem; /* intysar was here */
+  line-height: 1.45; /* intysar was here */
+}
+#slide9-1 .slide-content > div:last-child > div { 
+  padding: 1rem; /* intysar was here - reduce total box padding */
+}
+#slide9-1 .slide-content > div:last-child h3 { 
+  font-size: 1rem; /* intysar was here - reduce title size */
+}
+#slide9-1 .slide-content > div:last-child p { 
+  font-size: 2.2rem; /* intysar was here - reduce total amount size */
+  margin: 0.4rem 0; /* intysar was here - tighten margin */
+}
+
+/* ===== NEW SLIDE 3 INTRODUCTION REDESIGN ===== */
+
+/* Hero Container with Background Image */
+.intro-hero-container {
+  width: 100%;
+  margin: 1rem 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.intro-hero-bg {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.intro-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 255, 136, 0.85) 0%,
+    rgba(26, 26, 26, 0.75) 50%,
+    rgba(18, 18, 18, 0.9) 100%
+  );
+  backdrop-filter: blur(2px);
+}
+
+.intro-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 1rem;
+  animation: fadeInScale 1s ease-out;
+}
+
+.intro-hero-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(0, 255, 136, 0.2);
+  border: 3px solid var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.8rem;
+  animation: pulseGlow 2s infinite;
+}
+
+.intro-hero-icon i {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  text-shadow: 0 0 15px rgba(0, 255, 136, 0.8);
+}
+
+.intro-hero-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7),
+               0 0 20px rgba(0, 255, 136, 0.5);
+  letter-spacing: 1px;
+}
+
+.intro-hero-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 300;
+  font-style: italic;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Introduction Info Cards Grid */
+.intro-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.intro-info-card {
+  background: linear-gradient(
+    135deg,
+    rgba(44, 62, 80, 0.4) 0%,
+    rgba(26, 26, 26, 0.6) 100%
+  );
+  border-radius: 12px;
+  padding: 1rem;
+  border-left: 4px solid var(--primary-color);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-info-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 255, 136, 0.1) 0%,
+    transparent 50%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.intro-info-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 255, 136, 0.3),
+              0 5px 15px rgba(0, 0, 0, 0.4);
+  border-left-width: 6px;
+}
+
+.intro-info-card:hover::before {
+  opacity: 1;
+}
+
+.intro-card-icon {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.8rem;
+  box-shadow: 0 5px 15px rgba(0, 255, 136, 0.4);
+  transition: all 0.3s ease;
+}
+
+.intro-info-card:hover .intro-card-icon {
+  transform: rotate(360deg) scale(1.1);
+  box-shadow: 0 8px 25px rgba(0, 255, 136, 0.6);
+}
+
+.intro-card-icon i {
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.intro-card-content h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-light);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.intro-card-content p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: rgba(245, 245, 245, 0.9);
+  text-align: justify;
+}
+
+/* Pulse Glow Animation */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.4),
+                0 0 30px rgba(0, 255, 136, 0.2);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 255, 136, 0.6),
+                0 0 50px rgba(0, 255, 136, 0.3);
+    transform: scale(1.05);
+  }
+}
+
+/* Fade In Scale Animation */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== DIAGRAM CONTAINER ===== */
+.diagram-container { 
+  width: 100%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  margin: 1rem 0; 
+  position: relative; 
+}
+
+.diagram-img { 
+  max-width: 100%; 
+  max-height: 50vh; 
+  border-radius: 8px; 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); 
+  transition: transform 0.3s ease; 
+  cursor: zoom-in; 
+}
+
+.diagram-img:hover { 
+  transform: scale(1.02); 
+}
+
+/* ===== TECH GRID ===== */
+.tech-grid { 
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 2rem; 
+  margin-top: 2rem; 
+}
+
+.tech-item {
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center;
+  background-color: rgba(44, 62, 80, 0.3); 
+  border-radius: 10px; 
+  padding: 1.5rem;
+  transition: all 0.3s ease; 
+  cursor: pointer; 
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tech-item:hover { 
+  transform: translateY(-10px); 
+  background-color: rgba(44, 62, 80, 0.5); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.tech-item img { 
+  max-width: 80px; 
+  max-height: 80px; 
+  margin-bottom: 1rem; 
+  filter: drop-shadow(0 0 5px rgba(0, 255, 136, 0.5)); 
+  transition: transform 0.3s ease; 
+}
+
+.tech-item:hover img { 
+  transform: scale(1.1); 
+}
+
+.tech-images { 
+  display: flex; 
+  gap: 0.5rem; 
+}
+
+.tech-images img { 
+  max-width: 40px; 
+  max-height: 40px; 
+}
+
+/* ===== VIDEO CONTAINER ===== */
+.video-container { 
+  width: 100%; 
+  margin: 1.5rem 0; 
+  position: relative; 
+  border-radius: 10px; 
+  overflow: hidden; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+}
+
+.video-container video { 
+  width: 100%; 
+  max-height: 50vh; 
+  display: block; 
+  border-radius: 10px; 
+}
+
+/* ===== IMAGE PLACEHOLDER ===== */
+.image-placeholder { 
+  width: 100%; 
+  position: relative; 
+  text-align: center; 
+}
+
+.image-placeholder img { 
+  max-width: 100%; 
+  max-height: 50vh; 
+  border-radius: 10px; 
+}
+
+.image-placeholder p { 
+  margin-top: 1rem; 
+  font-style: italic; 
+  color: var(--text-color); 
+  opacity: 0.8; 
+}
+
+/* ===== CONCLUSION CONTENT ===== */
+.conclusion-content { 
+  padding: 1.5rem; 
+  background-color: rgba(44, 62, 80, 0.3); 
+  border-radius: 10px; 
+  border-left: 4px solid var(--primary-color); 
+}
+
+.conclusion-content p { 
+  margin-bottom: 1rem; 
+  line-height: 1.6; 
+  font-size: 1.1rem; 
+}
+
+.conclusion-content strong { 
+  color: var(--primary-light); 
+}
+
+/* ===== SOLUTION BOX & FEATURE BOXES ===== */
+.solution-box { 
+  background-color: rgba(44, 62, 80, 0.3); 
+  border-radius: 10px; 
+  padding: 1.5rem; 
+  margin-top: 1rem; 
+  border-left: 4px solid var(--primary-color); 
+}
+
+.solution-box p { 
+  font-size: 1.2rem; 
+  line-height: 1.6; 
+  margin-bottom: 1.5rem; 
+  font-style: italic; 
+  color: var(--primary-light); 
+}
+
+.feature-boxes { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 1.5rem; 
+  margin-top: 1.5rem; 
+}
+
+.feature-box { 
+  flex: 1; 
+  min-width: 250px; 
+  background-color: rgba(26, 26, 26, 0.5); 
+  border-radius: 8px; 
+  padding: 1rem; 
+  display: flex; 
+  align-items: flex-start; 
+  gap: 1rem; 
+  transition: all 0.3s ease; 
+}
+
+.feature-box:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.feature-icon { 
+  width: 50px; 
+  height: 50px; 
+  background-color: var(--primary-color); 
+  border-radius: 50%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+.feature-icon i { 
+  font-size: 1.5rem; 
+  color: white; 
+}
+
+.feature-content h4 { 
+  font-size: 1.1rem; 
+  margin-bottom: 0.5rem; 
+  color: var(--primary-light); 
+}
+
+.feature-content p { 
+  font-size: 0.9rem; 
+  line-height: 1.4; 
+  color: var(--text-color); 
+}
+
+/* ===== THANK YOU SLIDE ===== */
+.thank-you-slide {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: auto; /* intysar was here */
+  max-height: calc(100vh - 60px); /* intysar was here - larger overall height */
+  padding-top: 1rem; /* intysar was here - slightly more top padding */
+  padding-bottom: 1rem; /* intysar was here - slightly more bottom padding */
+}
+
+.thank-you-container {
+  width: 100%;
+  max-width: 820px; /* intysar was here - wider */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem; /* intysar was here - larger gap */
+}
+
+.thank-you-circle {
+  width: 150px; /* intysar was here - bigger circle */
+  height: 150px; /* intysar was here */
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 45px rgba(0, 255, 136, 0.6), /* intysar was here - stronger shadow */
+              0 0 90px rgba(0, 255, 136, 0.35); /* intysar was here */
+  animation: thankYouPulse 3s infinite ease-in-out;
+  margin-bottom: 1rem; /* intysar was here */
+}
+
+@keyframes thankYouPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 45px rgba(0, 255, 136, 0.6),
+                0 0 90px rgba(0, 255, 136, 0.35);
+  }
+  50% {
+    transform: scale(1.06); /* intysar was here - slightly more pronounced pulse */
+    box-shadow: 0 0 60px rgba(0, 255, 136, 0.8),
+                0 0 120px rgba(0, 255, 136, 0.4);
+  }
+}
+
+.thank-you-inner {
+  width: 130px; /* intysar was here - larger inner */
+  height: 130px; /* intysar was here */
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thank-you-icon {
+  font-size: 3.8rem; /* intysar was here - larger icon */
+  color: white;
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.55); /* intysar was here */
+}
+
+.conclusion-points {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+
+/* Robotic panel styling for generic boxes */
+.intro-box,
+.tech-item,
+.intro-info-card,
+.distribution-text-card,
+.partnerships-column,
+.personnel-column {
+    background: linear-gradient(145deg, rgba(10, 14, 24, 0.95), rgba(7, 10, 18, 0.9));
+    border-radius: 14px;
+    border: 1px solid rgba(0, 224, 255, 0.28);
+    box-shadow:
+        0 16px 40px rgba(0, 0, 0, 0.8),
+        0 0 18px rgba(0, 224, 255, 0.35);
+}
+
+/* Accent edge in 3D‑printing orange for important sections */
+.intro-box,
+.pricing-card.highlight,
+.pricing-table,
+.promotional-grid .promo-item {
+    border-left: 3px solid var(--accent-color);
+}
+
+
+
+
+

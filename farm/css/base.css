@@ -1,0 +1,172 @@
+:root {
+    /* Agriculture / Smart Farm Colors */
+    --primary-color: #4CAF50;        /* Green crops */
+    --primary-dark: #2E7D32;         /* Dark green */
+    --primary-light: #81C784;        /* Light green */
+
+    --secondary-color: #5D4037;      /* Soil brown */
+    --text-color: #F1F8E9;           /* Soft white */
+    --background-dark: #1B2A1A;      /* Dark forest */
+    --background-darker: #0F1A0F;    /* Night farm */
+
+    --accent-color: #FFC107;         /* Sun / harvest */
+    --shadow-color: rgba(0, 0, 0, 0.7);
+
+    --glow-color: rgba(76, 175, 80, 0.45);
+    --time-ripple: rgba(255, 193, 7, 0.18);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-darker);
+  color: var(--text-color);
+  overflow: hidden;
+  height: 100vh;
+  position: relative;
+}
+
+/* Subtle farm grid (fields) */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.03),
+      rgba(255,255,255,0.03) 1px,
+      transparent 1px,
+      transparent 80px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.03),
+      rgba(255,255,255,0.03) 1px,
+      transparent 1px,
+      transparent 80px
+    );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Presentation Container */
+.presentation-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* 🌾 Animated Background – Agriculture Theme */
+.animated-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        /* Sun glow */
+        radial-gradient(circle at 80% 10%, rgba(255, 193, 7, 0.25) 0%, transparent 45%),
+        /* Crop green glow */
+        radial-gradient(circle at 20% 90%, rgba(76, 175, 80, 0.25) 0%, transparent 50%),
+        /* Sky to soil gradient */
+        linear-gradient(
+          180deg,
+          #1B5E20 0%,
+          #2E7D32 40%,
+          #1B2A1A 70%,
+          #0F1A0F 100%
+        );
+}
+
+/* 🌿 Floating agriculture icons */
+.animated-bg::before {
+    content: '🌾';
+    position: absolute;
+    top: 8%;
+    left: 12%;
+    font-size: 7rem;
+    opacity: 0.06;
+    animation: leafFloat 18s ease-in-out infinite;
+}
+
+.animated-bg::after {
+    content: '🐄';
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    font-size: 6rem;
+    opacity: 0.06;
+    animation: leafFloat 22s ease-in-out infinite reverse;
+}
+
+@keyframes leafFloat {
+    0%, 100% { transform: translateY(0) translateX(0); }
+    25% { transform: translateY(-12px) translateX(8px); }
+    50% { transform: translateY(-6px) translateX(-6px); }
+    75% { transform: translateY(-10px) translateX(4px); }
+}
+
+/* 🌱 Particles = pollen */
+.particles-container {
+  position: absolute;
+  inset: 0;
+}
+
+.particle {
+  position: absolute;
+  background-color: var(--primary-light);
+  border-radius: 50%;
+  opacity: 0.35;
+  box-shadow: 0 0 6px var(--primary-light);
+  animation: pollenFloat 14s infinite ease-in-out;
+}
+
+@keyframes pollenFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+/* 🌞 Glow effect (sun energy) */
+.glow-effect {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 55%;
+  height: 55%;
+  background: radial-gradient(circle, var(--glow-color) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  opacity: 0.4;
+  pointer-events: none;
+  animation: pulse 9s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+/* ☀️ Energy cycle ring */
+.glow-effect::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      var(--time-ripple) 120deg,
+      transparent 240deg,
+      var(--time-ripple) 360deg
+    );
+  border-radius: 50%;
+  animation: sunSpin 12s linear infinite;
+}
+
+@keyframes sunSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
